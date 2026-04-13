@@ -1,0 +1,23 @@
+{
+  "name": "frontend-test",
+  "version": "1.0.0",
+  "description": "Frontend assessment with JS, TS, Tailwind, Redux",
+  "main": "index.html",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html"
+  },
+  "keywords": ["javascript", "typescript", "tailwind", "redux"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "parcel": "^2.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0"
+  },
+  "dependencies": {
+    "tailwindcss": "3.4.3",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0"
+  }
+}
